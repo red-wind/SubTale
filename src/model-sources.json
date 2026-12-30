@@ -1,0 +1,22 @@
+{
+  "sources": [
+    {
+      "id": "ms",
+      "name": "ModelScope",
+      "region": "cn",
+      "url": "https://modelscope.cn/models/{repo}/resolve/master/{file}"
+    },
+    {
+      "id": "hf",
+      "name": "Hugging Face",
+      "region": "global",
+      "url": "https://huggingface.co/{repo}/resolve/{revision}/{file}"
+    },
+    {
+      "id": "mirror",
+      "name": "HF Mirror",
+      "region": "cn",
+      "url": "https://hf-mirror.com/{repo}/resolve/{revision}/{file}"
+    }
+  ]
+}

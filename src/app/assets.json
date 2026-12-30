@@ -1,0 +1,226 @@
+[
+  {
+    "name": "faster_whisper-0.10.1-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/8e/bd/81f2ab3adc12b4e63c8fe8a50a4abfd6f32bf58a0b5abbfb7c584946cf82/faster_whisper-0.10.1-py3-none-any.whl",
+    "sha256": "27935ef45598ed53ae954d42e6c696852b4f675daf080cd8d958238136309ff8",
+    "size": 1540573,
+    "group": "vad"
+  },
+  {
+    "name": "faster_whisper-1.2.1-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/05/99/49ee85903dee060d9f08297b4a342e5e0bcfca2f027a07b4ee0a38ab13f9/faster_whisper-1.2.1-py3-none-any.whl",
+    "sha256": "79a66ad50688c0b794dd501dc340a736992a6342f7f95e5811be60b5224a26a7",
+    "size": 1118909,
+    "group": "lib"
+  },
+  {
+    "name": "ctranslate2-4.9.4-cp314-cp314-win_amd64.whl",
+    "url": "https://files.pythonhosted.org/packages/58/df/096ae70978b84bfabb85d455dece42cc5d4f3f81814f49bb9be1865025cf/ctranslate2-4.9.4-cp314-cp314-win_amd64.whl",
+    "sha256": "caf07d0d429999cf4886668eda2110e32b2f68f3b8dd656132029ff97f9b3633",
+    "size": 23855190,
+    "group": "lib"
+  },
+  {
+    "name": "onnxruntime-1.32.0-cp314-cp314-win_amd64.whl",
+    "url": "https://files.pythonhosted.org/packages/da/50/bcc038601b4c044f07925ac11dc04e8ad4bbea87db9b4b3a2ac0823c6ddb/onnxruntime-1.32.0-cp314-cp314-win_amd64.whl",
+    "sha256": "2b08ee990d00ab2ee129c5e039f7339963335a4d76f5bd22bfb4f896ae1cec0a",
+    "size": 17123630,
+    "group": "lib"
+  },
+  {
+    "name": "pyyaml-6.0.5-cp314-cp314-win_amd64.whl",
+    "url": "https://files.pythonhosted.org/packages/f5/a6/6228daf3b34fcc1a168870ccb88caa62eebf29b526970da7ec22ed2571c7/pyyaml-6.0.5-cp314-cp314-win_amd64.whl",
+    "sha256": "141dbb7ddd9207ca020721adc8e4ab8ace1e05303a9c92d0d22f1a40201d30e1",
+    "size": 158137,
+    "group": "lib"
+  },
+  {
+    "name": "tokenizers-0.23.3-cp310-abi3-win_amd64.whl",
+    "url": "https://files.pythonhosted.org/packages/d1/6c/24f074c9a0efb98e61b20aafe6b2641922d5db24e447d5d6daffd9e17555/tokenizers-0.23.3-cp310-abi3-win_amd64.whl",
+    "sha256": "1f0823bb00c5fdc98e487354d54dd55a03848d61a1a0bf29a68c77f24f3b26c3",
+    "size": 2872101,
+    "group": "lib"
+  },
+  {
+    "name": "huggingface_hub-2.8.0-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/3f/46/7eaf352186f0255785a32016ea418f1f8a835b660a91c2cf14af70474ed5/huggingface_hub-2.8.0-py3-none-any.whl",
+    "sha256": "e70940e7dda7b2c49d5bfe521d380501322ba9b96c33745318ffd902793c5ad6",
+    "size": 874943,
+    "group": "lib"
+  },
+  {
+    "name": "click-8.5.1-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/31/7d/164b7ffc8624fe9efb4221bf9af485d5c1e41b9ae118045d2b6dc5457d8b/click-8.5.1-py3-none-any.whl",
+    "sha256": "8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37",
+    "size": 126163,
+    "group": "lib"
+  },
+  {
+    "name": "hf_xet-1.8.2-cp38-abi3-win_amd64.whl",
+    "url": "https://files.pythonhosted.org/packages/1c/6a/4339ce338aac94277456b0e9fd6dde4c5673fce39980c23c62847777b704/hf_xet-1.8.2-cp38-abi3-win_amd64.whl",
+    "sha256": "314b8ad7f03acfa754cbe42f4e3776da9b5f5e53ee833a5de529ed098cceaaa2",
+    "size": 4147924,
+    "group": "lib"
+  },
+  {
+    "name": "httpx2-2.18.1-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/ec/bc/be583006efe6a5bd50d64d3bbbea90d2bd42a5541868eda4d13359e17d18/httpx2-2.18.1-py3-none-any.whl",
+    "sha256": "72412b3d2491b60287ed0d261b197e3b1b884212a2054925cc486a8f3d878372",
+    "size": 99428,
+    "group": "lib"
+  },
+  {
+    "name": "httpcore2-2.18.1-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/3a/99/f09b0debe5548a1c72bda118309d664b281d463670d7afc54094e21784ab/httpcore2-2.18.1-py3-none-any.whl",
+    "sha256": "7efa2a2bb6ee1c499859276252e65083b7ac434f9781a96c9a6d7178b9eec252",
+    "size": 87299,
+    "group": "lib"
+  },
+  {
+    "name": "imageio_ffmpeg-0.8.2-py3-none-win_amd64.whl",
+    "url": "https://files.pythonhosted.org/packages/d9/07/73b19acba7237928a8199c5526d9370b842bf51db457c4cbe835d7d2b9cd/imageio_ffmpeg-0.8.2-py3-none-win_amd64.whl",
+    "sha256": "c5d528e1daa9c17c71d7a600c31e1a0983ca739a20dd014159b2b7431b0b1ea7",
+    "size": 38893844,
+    "group": "lib"
+  },
+  {
+    "name": "nvidia_cublas_cu12-12.9.2.10-py3-none-win_amd64.whl",
+    "url": "https://files.pythonhosted.org/packages/20/e2/fc9a0e985249d873150276d5afb02e39a66817fedbf1a385724393e505ed/nvidia_cublas_cu12-12.9.2.10-py3-none-win_amd64.whl",
+    "sha256": "623f43027d40d44ceadf0043f002bd25cf353e8f13ce90b9a87057019f560661",
+    "size": 553162896,
+    "group": "nvidia"
+  },
+  {
+    "name": "nvidia_cuda_runtime_cu12-12.9.79-py3-none-win_amd64.whl",
+    "url": "https://files.pythonhosted.org/packages/59/df/e7c3a360be4f7b93cee39271b792669baeb3846c58a4df6dfcf187a7ffab/nvidia_cuda_runtime_cu12-12.9.79-py3-none-win_amd64.whl",
+    "sha256": "8e018af8fa02363876860388bd10ccb89eb9ab8fb0aa749aaf58430a9f7c4891",
+    "size": 3591604,
+    "group": "nvidia"
+  },
+  {
+    "name": "nvidia_cudnn_cu12-9.29.0.40-py3-none-win_amd64.whl",
+    "url": "https://files.pythonhosted.org/packages/3e/fe/ed733d2337cdde5af83f6520778c90d5fe6bd5e5cbca16e368e8392ae5f8/nvidia_cudnn_cu12-9.29.0.40-py3-none-win_amd64.whl",
+    "sha256": "69e3b98a4307d9981cdb9503e252a9c7d1d760ded838b5728db98b714ba97088",
+    "size": 698319054,
+    "group": "nvidia"
+  },
+  {
+    "name": "anyio-4.16.0-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/a9/16/7757fb84c819accc7d7e9af5291b261e4abb8627ee040f99e7d35ef2457a/anyio-4.16.0-py3-none-any.whl",
+    "sha256": "c66ae634e0b8228396b801741beb3294326d4b6102f7bba4041c0dfb58c29026",
+    "size": 134521,
+    "group": "lib"
+  },
+  {
+    "name": "av-19.1.0-cp312-abi3-win_amd64.whl",
+    "url": "https://files.pythonhosted.org/packages/6b/d0/e684dc38aa450adc3734d3fd757d331728a90cb3e14812199ab874b7ed5d/av-19.1.0-cp312-abi3-win_amd64.whl",
+    "sha256": "08f65c244f6101d295d0562d7fccec842322c6835559054408d5a07a47b85bd7",
+    "size": 30079904,
+    "group": "lib"
+  },
+  {
+    "name": "filelock-4.7.0-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/98/67/9a25620cfe8714d1cbc824dfa137726f51c3f96907d03481d59dc4b9a826/filelock-4.7.0-py3-none-any.whl",
+    "sha256": "4683ff145006a0a568ae9ebcacedab5b7c36974ff1852beb8d24eb543b68769b",
+    "size": 250968,
+    "group": "lib"
+  },
+  {
+    "name": "fsspec-2026.9.0-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/6c/c0/a98505f18594f1bce828bb159cec0fcf9860562f1a2c85913409fc8f3d9e/fsspec-2026.9.0-py3-none-any.whl",
+    "sha256": "8dd6e646e99ea382bd85f97a45e6b526a442d79423a7dc673f1e2756d05fcb5f",
+    "size": 221738,
+    "group": "lib"
+  },
+  {
+    "name": "h11-0.16.0-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/04/4b/29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1/h11-0.16.0-py3-none-any.whl",
+    "sha256": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86",
+    "size": 37515,
+    "group": "lib"
+  },
+  {
+    "name": "idna-3.22-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/30/a7/caf58945e4b58d65a2e1600a58874c054186ed409c4ea39de423a0862dcb/idna-3.22-py3-none-any.whl",
+    "sha256": "31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4",
+    "size": 70668,
+    "group": "lib"
+  },
+  {
+    "name": "numpy-2.5.5-cp314-cp314-win_amd64.whl",
+    "url": "https://files.pythonhosted.org/packages/74/e2/494516771374b43060c1b778b371cba53d576abd3aee1275eecd73896e3b/numpy-2.5.5-cp314-cp314-win_amd64.whl",
+    "sha256": "20145b11776d2f7570cd61351b156a51d3a341822282095baa819d87272bc710",
+    "size": 12710543,
+    "group": "lib"
+  },
+  {
+    "name": "packaging-26.4-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/ba/7b/5504f91c9c2733f693d7759e50ede5d27119d4da7e5836c46d3b5ff81d56/packaging-26.4-py3-none-any.whl",
+    "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+    "size": 140049,
+    "group": "lib"
+  },
+  {
+    "name": "protobuf-7.37.1-cp310-abi3-win_amd64.whl",
+    "url": "https://files.pythonhosted.org/packages/42/58/ad17a11e101083565f338e9d21aa31bff4a10a81cbfec25f3dc6153bee11/protobuf-7.37.1-cp310-abi3-win_amd64.whl",
+    "sha256": "95e9203bdda228df098d4edee78602d00d31939189cddebd488e2c3990834cc8",
+    "size": 473735,
+    "group": "lib"
+  },
+  {
+    "name": "tqdm-4.70.2-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/62/3b/1be88874b4a3ba59026e1eb28bf3a1e9b56641162e86cbfd38baeb3282d9/tqdm-4.70.2-py3-none-any.whl",
+    "sha256": "5420da0446299e28e4ffacbf567e78f76c304202c830ce2d8333284137ec592e",
+    "size": 80326,
+    "group": "lib"
+  },
+  {
+    "name": "truststore-0.10.5-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/51/e9/3a7820be2bb0fe53b6bc9c3be26d3d1158004e4c3ab953aa6840b955b1e9/truststore-0.10.5-py3-none-any.whl",
+    "sha256": "9aaaedaefaf06d8b206278cf8b5012bc897f485a874503501e12d776df78951c",
+    "size": 19017,
+    "group": "lib"
+  },
+  {
+    "name": "typing_extensions-4.16.0-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl",
+    "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+    "size": 45571,
+    "group": "lib"
+  },
+  {
+    "name": "colorama-0.4.6-py2.py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/d1/d6/3965ed04c63042e047cb6a3e6ed1a63a35087b6a609aa3a15ed8ac56c221/colorama-0.4.6-py2.py3-none-any.whl",
+    "sha256": "4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6",
+    "size": 25335,
+    "group": "lib"
+  },
+  {
+    "name": "flatbuffers-26.12.11-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/e6/7f/bcc7654037a71c703a330be75a85a76b0b548c8d0edbfe092a662d268724/flatbuffers-26.12.11-py3-none-any.whl",
+    "sha256": "d66fbef33012bcb895eed8254f91ced8c3d5ef4ed6019ae3fe96195edd53e6b3",
+    "size": 30962,
+    "group": "lib"
+  },
+  {
+    "name": "nvidia_cuda_nvrtc_cu12-12.9.86-py3-none-win_amd64.whl",
+    "url": "https://files.pythonhosted.org/packages/52/de/823919be3b9d0ccbf1f784035423c5f18f4267fb0123558d58b813c6ec86/nvidia_cuda_nvrtc_cu12-12.9.86-py3-none-win_amd64.whl",
+    "sha256": "72972ebdcf504d69462d3bcd67e7b81edd25d0fb85a2c46d3ea3517666636349",
+    "size": 76408187,
+    "group": "nvidia"
+  },
+  {
+    "name": "llama-b12032-bin-win-cpu-x64.zip",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12032/llama-b12032-bin-win-cpu-x64.zip",
+    "sha256": "5296f5d18bb7d422c7c26f4bb9bc796d9d4f41e1312a8c296cff475bdc60d0d4",
+    "size": 24582754,
+    "group": "cpu"
+  },
+  {
+    "name": "llama-b12032-bin-win-vulkan-x64.zip",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12032/llama-b12032-bin-win-vulkan-x64.zip",
+    "sha256": "19a8bbf269fa683ae7bc04f886c9c2a93e0655c2606f37d2b60069bf9e8bcc32",
+    "size": 37523450,
+    "group": "vulkan"
+  }
+]

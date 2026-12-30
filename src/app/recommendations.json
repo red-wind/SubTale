@@ -1,0 +1,45 @@
+{
+  "auto": {
+    "label": ["自动推荐", "Automatic"],
+    "description": ["根据显存和翻译方向选择，优先使用本机已有模型。", "Chooses by video memory and language pair, preferring models already on this computer."]
+  },
+  "profiles": {
+    "light": {
+      "label": ["快速处理", "Fast"],
+      "description": ["适合快速预览或显存较少的电脑。人名和双关语建议再看一遍。", "For previews or limited video memory. Check names and wordplay."],
+      "min_vram": 0,
+      "speech": "base",
+      "translation": ["hy18", "qw4", "hy7", "index9"],
+      "directions": {}
+    },
+    "balanced": {
+      "label": ["均衡", "Balanced"],
+      "description": ["兼顾速度与细节，适合日常剧集。", "Balances speed and detail for everyday viewing."],
+      "min_vram": 4600,
+      "speech": "small",
+      "translation": ["qw4", "hy18", "hy7", "index9"],
+      "directions": {}
+    },
+    "quality": {
+      "label": ["最佳质量", "Best quality"],
+      "description": ["优先保留对白的语气和含义，处理时间较长。", "Favors nuance and tone. Processing takes longer."],
+      "min_vram": 7600,
+      "speech": "large-v2",
+      "translation": ["hy7", "qw4", "hy18", "index9"],
+      "directions": {
+        "en>zh": ["index9", "hy7"],
+        "en>zh-Hant": ["index9", "hy7"],
+        "ko>zh": ["index9", "hy7"],
+        "ko>zh-Hant": ["index9", "hy7"],
+        "zh>ja": ["index9", "hy7"],
+        "en>ko": ["index9", "hy7"]
+      }
+    }
+  },
+  "speech_fallback": ["base", "small", "large-v2", "large-v3", "tiny"],
+  "link_order": {
+    "speech": ["large-v3", "large-v2", "small", "base", "tiny"],
+    "translation": ["hy7", "qw4", "hy18", "index9"]
+  },
+  "quick_pick": "hy7"
+}

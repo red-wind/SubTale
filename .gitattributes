@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.png -text
+# Preserve the bytes used to identify the installed runtime across upgrades.
+src/app/assets.json -text
+src/app/catalog.json -text

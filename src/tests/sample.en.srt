@@ -1,0 +1,7 @@
+1
+00:00:01,000 --> 00:00:02,800
+Jordan, are you on duty?
+
+2
+00:00:03,000 --> 00:00:05,200
+Emma is on the way to the station.

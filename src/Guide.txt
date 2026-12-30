@@ -1,0 +1,154 @@
+SubTale 1.1.0 for Windows x64
+
+Your first subtitles
+
+Drop a video into the window. Leave Transcribe and Translate on, choose the language you want to read, then select Start. SubTale selects an audio track automatically. For Harbor.mkv, look for Harbor.srt in the same folder.
+
+Turn off Translate to keep the spoken language. If you already have a UTF-8 SRT, VTT or ASS file, drop it into an empty queue. Leave only Translate on and choose the target language.
+
+You can translate into English, Simplified Chinese, Traditional Chinese, Japanese or Korean. Settings → General changes the language of the app separately. Press Esc to return to the queue.
+
+Adding files during a run
+
+Drop more files or a folder into the queue while SubTale is working. New files use the current settings. If transcription is on, add video or audio. For translation alone or repairs, add subtitle files. SubTale skips duplicates and conflicting output names.
+
+Each group finishes before the next one starts. If you add a file while the last group is being transcribed or translated, it goes into a new group even when the current group has room. The time estimate uses newly translated lines and excludes model startup and scene analysis.
+
+Preview a few lines
+
+Select a file and choose Try a sample. The preview uses up to 12 cues from the first 45 seconds of dialogue and writes no subtitle file. A full translation has more context and can use different wording.
+
+Existing subtitles and audio
+
+SubTale looks for matching subtitles beside the film and then checks embedded text tracks. It checks the language and coverage. It transcribes audio when the track language is unknown, you pick a track number or you turn on speaker labels. Transcribe checks for speech components before processing. Drop just the subtitle file into an empty queue to skip that setup. If a single video is skipped because the subtitle already exists, choose Translate existing and check the new filename before starting.
+
+Choose SRT, VTT or ASS in Settings → General. SRT is the default. Converting between formats preserves dialogue and timing where possible. ASS uses hundredths of a second. Animation, karaoke and some inline formatting can be lost. Image subtitles require separate recognition.
+
+Open Audio and transcription to pick a track or recheck unclear speech. Speaker labels require a separate download of about 27 MB. Numbers start over for each film. Short or overlapping lines and background music can lead to missing or incorrect labels.
+
+Resuming and watching
+
+Drafts stay on this device. Reopen SubTale, choose Restore queue, check the files and settings, then select Start. Existing outputs are skipped. Changes to files or settings can restart processing. Finished drafts are cleared. The next run removes drafts older than seven days.
+
+Clear the queue and turn on Transcribe. Go to Settings → General → Watch folder. SubTale processes only new media in that folder after it can read the file and its size and modification time have stayed unchanged for at least 15 seconds. Originals stay in place. Subfolders are excluded. Watching stops when you exit, add files manually or a job fails.
+
+Speaker labels use WeSpeaker ResNet34-LM, converted to ONNX by Alkd and licensed under CC BY 4.0. The model is downloaded separately and used unchanged.
+https://huggingface.co/Alkd/speaker-embedding-onnx
+https://creativecommons.org/licenses/by/4.0/
+
+Keep both files
+
+Check the filename at the bottom before starting. An existing file with the same name will be skipped. To keep several versions, choose Settings → General → Subtitle filenames → Add language code. An English translation becomes Harbor.en.srt. For transcription alone, the suffix follows the spoken language.
+
+Translating Harbor.srt automatically adds a suffix to protect the source. If two inputs would produce the same filename, select one and press Delete to remove it from the queue. The file stays on disk. Double-click a filename to locate it in Explorer.
+
+Two or three languages
+
+For English above the original dialogue, open Settings → General → Subtitle layout. Set Target language to English and Original dialogue to Original last. Choose Original first to reverse the order. With language codes on, Harbor.en+orig.srt means English comes first.
+
+Second translation adds another translation of the same original lines. Both translations must finish and match the original cue numbers and times before the file is saved. Identical lines appear once. If three lines cover too much of the picture, turn off the original or the second translation.
+
+A season at a time
+
+Drop a folder, use Add folder or select several files in Explorer and choose Send to → SubTale. On Windows 11, you may need Show more options first. Settings → General controls whether subfolders are included.
+
+The default group size is five. The first group finishes and saves before the next one starts. For long films, try one to three at a time. For short clips, try ten. The range is 1–100. Allow about 115 MB of temporary space per hour of audio in a group. When translating only SRT files, the same model can stay loaded between groups.
+
+Folder scans skip hidden files, system files, folder links and previously repaired copies. When translating, they also skip files marked with the target language. Drop an individual file to include it. Changing the switches filters the queue. Clear removes hidden entries as well.
+
+Find a file that needs attention
+
+Choose History after a job finishes, or open Settings → History. Pick a date and time to look up an earlier job. Each row shows where the subtitles went or why a file was skipped or failed. View log shows the speech engine, translation model, retries and error messages.
+
+A file marked Review has been saved. If you see “Duration too short · Cues 34, 78”, open the subtitles and check cues 34 and 78. SubTale flags overlaps and cues shorter than 0.3 seconds. It checks reading speed across wrapped lines once a cue has at least eight characters excluding spaces. The limit is 12 characters per second for Chinese, Japanese and Korean text and 21 for other scripts. Proofread checks each language separately in labeled bilingual subtitles.
+
+To retry failures, choose Keep failed files only, resolve the issue, then select Start. Stopping leaves completed files in place. Run the same queue again with the same naming settings to skip them.
+
+Line breaks and timing
+
+Smart breaks is on by default under Settings → General. During transcription, SubTale uses word timings, pauses and punctuation to split long stretches of speech. When wrapping existing subtitles, it keeps cue numbers and times intact. Short Chinese sentences usually fit on one line. Longer ones can break at punctuation or a new clause. Your player may also wrap text to fit the window.
+
+Existing line breaks, styled lines and language pairs keep their layout. To join a short Chinese sentence that already breaks at a comma, check the suggestions under Proofread → Line breaks.
+
+Hearing a dub or a commentary track? Open Audio and transcription on the same page and change the track number. Track 1 is the first audio stream. The choice applies to the whole batch. Use Check files at the bottom of General if transcription fails.
+
+Proofread a season
+
+Drop the SRT files into an empty queue or wait for a batch to finish, then choose Proofread above the file list. Select a few episodes first to limit the scope. Choose the title and select Flagged to check brief or overlapping lines and inconsistent names. Select Line breaks to preview new breaks in green, then choose Apply to selected.
+
+For a character with two spellings, pick a pair under Name variants or enter both spellings next to Find and choose Preview. A pinned name takes priority. Otherwise SubTale suggests the spelling found in more episode records. Select matches with Ctrl or Shift, or select the current page of up to 250 lines. Bulk edits skip lines you already changed in this session. Save a preferred spelling under Series & names for future episodes.
+
+Select a cue and choose Listen. If there is no unique matching file, use Link media. You can edit the start and end times. For a clip up to 30 seconds, choose Transcribe again, check the transcript, then use it or translate it into the first target language. For multilingual subtitles, select the line to replace in the lower box first. Choose Apply edit to keep the change.
+
+Undo steps back through edits in this session. Save copies writes Harbor.reviewed.srt beside the original. Further copies get a number. The original and earlier exports stay intact. Unsaved edits and undo history are discarded when you leave the page.
+
+Automatic repairs
+
+Choose Repair subtitles, drop in the file and select Start. SubTale saves a separate copy. The suffix is .fixed.srt, .修复.srt or .修復.srt depending on the interface language. To retry a translation, keep one matching original in the same folder. The title, cue numbers and times must match. Without that match, SubTale checks timing and removes obvious stray formatting where possible.
+
+To adjust drifting subtitles, keep a matching video beside the file and turn on Align to audio. If the match is uncertain, no copy is saved. Leave this option off to preserve timestamps. SubTale retries translations that appear to contain lines from a nearby cue. Persistent formatting errors or substantial overlap in the dialogue can prevent a new translation from being saved.
+
+Keep a character’s name consistent
+
+In the main window, turn on Translate and choose the target language. Select the episodes and open Series & names. Choose the title in the lower section. Enter the original name and the spelling you prefer, then select Save name. The change applies to future translations of this title in the selected language. Unpin removes the preference. Existing subtitle files stay as they are.
+
+SubTale groups episodes by folder, title and subtitle language. It recognizes names such as Harbor S01E02, Harbor Episode 3 and Harbor 04. A file without an episode number is usually treated as a separate film.
+
+To connect seasons in different folders, select them and choose Group files. With no selection, this applies to the entire visible queue. Files join in queue order. If you move or rename them, check the group again. Reset grouping restores automatic detection.
+
+Series memory can refer to up to 20 earlier saved episodes. Turning it off keeps your pinned names in use. Forget this title clears automatic entries for one title and language. Settings → General → Clear series memory clears automatic entries across titles. Both keep your groups and pinned names.
+
+Choose a model
+
+Open Languages & models from the queue. Choose the source and up to two translation languages. The model suggestions and download size update as you go. Save to update the queue and General settings. To swap two translations, choose the second language as your first.
+
+Start with Automatic. The transcription model turns speech into text. The translation model reads that text. To change either one, try a short clip first. Save your choice before starting the next batch.
+
+Automatic considers video memory and the language in each file. For two translations, SubTale selects a model for each output separately. Open History → View log to check which model handled each track.
+
+Fast uses Whisper Base and Hy-MT2 1.8B for previews.
+Balanced uses Whisper Small and Qwen3 4B for everyday viewing.
+Best quality uses Whisper Large v2 and Hy-MT2 7B for dialogue.
+
+When Index-Translate 9B is available and fits in video memory, Best quality prefers it for English or Korean into Chinese, Chinese into Japanese, and English into Korean. You can keep using Hy-MT2 7B without downloading Index. To try Index, choose Download only in the model library or link a local GGUF file.
+
+CUDA transcription needs compute capability 7.5 or higher, at least 4600 MiB of graphics memory and the required runtime. A GTX 1060 uses the CPU for transcription and can try Vulkan for translation. Try CPU only if the display driver causes trouble. English transcription with the default Large v2 and NVIDIA acceleration can reuse a verified local PotPlayer Faster-Whisper-XXL installation. Otherwise, SubTale uses its built-in engine.
+
+When the language is wrong
+
+Open Languages & models, set Source language and select Save changes. After this batch, switch back to automatic detection and save again. Each video is assessed separately. The app checks the dialogue and uses filename tags such as .en as hints. Short clips and mixed languages can be difficult to identify.
+
+Under Advanced, choose a source language, a target language and a model. All targets sets a default for that source. A specific pair takes priority. Switching presets keeps these choices. Picking a fixed translation model overrides all language rules.
+
+Use existing files
+
+Open Model library & custom models. Paste the full path and press Enter, or use Ctrl+L in the system picker. Linked files stay where they are. Link them again after moving or replacing them. Removing a link leaves the original files intact.
+
+A folder scan looks up to ten levels deep for known files. It checks the size and SHA-256 digest. The catalog also recognizes specific versions of Tiny, Large v3 and Index-Translate 9B.
+
+For a custom translator, select one trusted GGUF chat model. For transcription, select the Faster Whisper folder containing model.bin, config.json, tokenizer.json and vocabulary.txt or vocabulary.json. The app tests whether the model loads. Translators must also return a numbered subtitle. Try a sample before committing to a season. Split files, raw PyTorch weights and remote model URLs are unsupported.
+
+Portable use
+
+Extract the whole archive and open SubTale.exe. Add files to see which components your task needs. Choose Download to prepare them or select Start. You can pause a download and resume it later. You can review existing SRT text and line breaks without any models.
+
+Keep models in the application folder to move them with the app. For example, put a complete speech model under models/whisper/large-v2 and a supported GGUF file under models/translation. For a shared folder, use Settings → Models → Change folder. Files in the previous location stay there. To link one model from another program, use Model library & custom models. Use Save without downloading to defer any missing model until a task needs it.
+
+Quit SubTale before copying the whole folder. A different GPU may require additional components. Check linked paths on the other computer. Desktop and Send to shortcuts are optional under Settings → General.
+
+Back up data and model-sources.json before extracting a new release over your copy. Keep the models and runtime folders. For a first move from an installed release, start in a separate folder and link the old models.
+
+The executables are unsigned. Check the ZIP against its SHA-256 before using it. You may need the Microsoft Visual C++ x64 runtime. Logs can include file names and paths. Keep data, logs and model folders private. Remove optional shortcuts before deleting the application folder.
+
+Components
+This package includes CPython 3.14.5 embedded for Windows with a modified python314._pth. See python\LICENSE.txt. Other components are obtained from their publishers. Check applicable licenses and redistribution terms before distributing software or models. See app\assets.json, app\catalog.json and the installed components for details.
+https://github.com/SYSTRAN/faster-whisper
+https://huggingface.co/Systran
+https://huggingface.co/tencent/Hy-MT2-1.8B-GGUF
+https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF
+https://huggingface.co/alexwkleung/Hy-MT2-7B-Abliterated-GGUF
+https://huggingface.co/IndexTeam/Index-Translate-9B-GGUF
+https://github.com/ggml-org/llama.cpp/releases/tag/b12032
+https://pypi.org/project/imageio-ffmpeg/
+https://ffmpeg.org/legal.html
+https://docs.nvidia.com/cuda/eula/index.html
