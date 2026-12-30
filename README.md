@@ -4,13 +4,11 @@
 
 Create subtitles from video or audio, or translate SRT, VTT and ASS files. Drop in `Harbor.mkv`, pick a language and click **Start**. SubTale saves `Harbor.srt` next to the video.
 
+**[Download SubTale 1.1.1 for Windows x64](https://github.com/red-wind/SubTale/releases/download/v1.1.1/SubTale-win-x64.zip)** · [SHA-256](https://github.com/red-wind/SubTale/releases/download/v1.1.1/SubTale-win-x64.zip.sha256) · [Release notes](https://github.com/red-wind/SubTale/releases/tag/v1.1.1)
+
 ![SubTale on Windows with the Transcribe and Translate switches enabled](images/main.png)
 
 ## Windows 10 and 11 · 64-bit
-
-Windows x64 · [Build from source](docs/build.md) · [Browse releases](https://github.com/red-wind/SubTale/releases)
-
-If no Windows ZIP is available, the build instructions produce `SubTale-win-x64.zip` and its SHA-256 checksum.
 
 Extract the entire ZIP to a folder you can write to and open **SubTale.exe**. Drop in a file and select **Start**. If anything is missing, SubTale shows the download size first. If you already have subtitles, drop them into an empty queue to skip the speech model.
 

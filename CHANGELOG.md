@@ -2,17 +2,13 @@
 
 [Home](README.md) · [简体中文](CHANGELOG.zh-CN.md)
 
-## Unreleased
+## [1.1.1](https://github.com/red-wind/SubTale/releases/tag/v1.1.1)
 
 - Publish the source under GPL-3.0-only. The Windows ZIP includes the license and third-party notices.
-
 - When Faster-Whisper-XXL misses English dialogue at the start of a video, SubTale checks the gap and transcribes it separately. Later subtitles keep their timing.
-
 - Saving model settings skips files already verified and unchanged. Download progress appears only during a transfer. Choose **Verify files** to run a fresh check.
-
 - Open Languages & models from the queue to choose the source and up to two translation languages. Model suggestions and download size update as you choose.
 - Choosing the second translation as the first now swaps their order. Returning to the queue through General now shows the current models.
-
 - Choose Fast, Balanced or Best quality in Models, or let SubTale choose based on available models and video memory.
 - Set a translator for a specific language pair. When you request two translations, SubTale selects a model for each.
 - Link Index-Translate 9B from another folder or download it from the model library.

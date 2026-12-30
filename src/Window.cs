@@ -17,8 +17,8 @@ using System.Reflection;
 using System.ComponentModel;
 
 [assembly: AssemblyTitle("SubTale")]
-[assembly: AssemblyVersion("1.1.0.4")]
-[assembly: AssemblyInformationalVersion("1.1.0")]
+[assembly: AssemblyVersion("1.1.1.0")]
+[assembly: AssemblyInformationalVersion("1.1.1")]
 public sealed partial class SubTale {
   readonly string home = AppDomain.CurrentDomain.BaseDirectory;
   readonly JavaScriptSerializer json = new JavaScriptSerializer{MaxJsonLength=Int32.MaxValue};

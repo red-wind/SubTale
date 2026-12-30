@@ -4,13 +4,11 @@
 
 从视频或录音里提取字幕，也能直接翻译 SRT、VTT 和 ASS 字幕。拖入 `北岸.mkv`，选好语言，点 **开始处理**。字幕会保存在同一文件夹，文件名是 `北岸.srt`。
 
+**[下载 SubTale 1.1.1 · Windows 64 位绿色版](https://github.com/red-wind/SubTale/releases/download/v1.1.1/SubTale-win-x64.zip)** · [SHA-256 校验文件](https://github.com/red-wind/SubTale/releases/download/v1.1.1/SubTale-win-x64.zip.sha256) · [版本说明](https://github.com/red-wind/SubTale/releases/tag/v1.1.1)
+
 ![SubTale 主窗口，有提取字幕和翻译字幕两个开关](images/main.zh-CN.png)
 
 ## 第一次用
-
-Windows 64 位 · [从源码构建](docs/build.zh-CN.md) · [查看发布版本](https://github.com/red-wind/SubTale/releases)
-
-如果发布页没有压缩包，可按构建说明生成 `SubTale-win-x64.zip` 和对应的 SHA-256 校验文件。
 
 完整解压到可写入的文件夹，双击 **SubTale.exe**。拖入文件，点 **开始处理**。缺少文件时会先显示下载量。已有字幕时，直接把字幕拖入空队列即可跳过听写模型。
 
